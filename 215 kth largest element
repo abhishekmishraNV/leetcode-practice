@@ -1,0 +1,7 @@
+class Solution{
+public int findkthLargest(int[]arr,k){
+int n = nums.length;
+Arrays.sort(arr,0,n);
+return arr[n-k];
+}
+}
